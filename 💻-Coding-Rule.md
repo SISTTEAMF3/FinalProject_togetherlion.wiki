@@ -1,6 +1,6 @@
 # ⌨️ 코딩규칙 
 :black_medium_small_square: 필요 없는 주석 쓰지 말기  
-:black_medium_small_square: 깔끔하게 작성하기 (다른 팀원이 봤을 때에도 눈에 잘 들어오게! 안 그러면 오류 찾는 것도, 코드 정리하는 것도 힘들어집니다)
+:black_medium_small_square: 깔끔하게 작성하기 (다른 팀원이 봤을 때에도 눈에 잘 들어오게! 안 그러면 오류 찾는 것도, 코드 정리하는 것도 힘들어집니다)  
 :black_medium_small_square: 정한 팀 규칙대로 코드 작성하기!
 #
 
