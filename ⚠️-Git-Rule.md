@@ -40,4 +40,4 @@
 
 
 `ex) git commit -m 'feat: Add map API'`  
-`ex) git commit -am 'docs: Update README.md`  
+`ex) git commit -am 'docs: Update README.md'`  
