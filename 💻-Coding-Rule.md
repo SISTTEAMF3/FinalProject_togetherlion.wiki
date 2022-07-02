@@ -7,15 +7,15 @@
 ## ① 변수명: camelCase 🐫 
 - 변수 이름 조금 길어지더라도, 이름 보고 무슨 역할을 하는 변수인지 알 수 있도록
 - 의미 없는 변수명 사용 ❌   
-  ex) var a, int n, String tmp (루프 변수는 상관 없음)
+  `ex) var a, int n, String tmp (루프 변수는 상관 없음)`
 - 변수명 짓기 귀찮더라도, 대충 짓기 ❌  
-  ex) 공구 변수 → String gonggu; (✖️)  
-      view페이지, DB 할 때 사용했던 단어 사용하기
+  `ex) 공구 변수 → String gonggu; (✖️)`   
+       view페이지, DB 할 때 사용했던 단어 사용하기
 - DTO 등 예외적인 상황일 때는 해당 없음
 
 ## ② 메서드명 
 - 동사형태 + 소문자로 시작  
-  ex) public void addMember()
+  `ex) public void addMember()`
 
 ## ③ Coding
 1. 공백 있게
