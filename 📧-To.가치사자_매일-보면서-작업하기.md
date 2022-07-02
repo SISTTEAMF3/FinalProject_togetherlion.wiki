@@ -26,7 +26,7 @@
 git switch -c 브랜치명
 ```
 🚨 제대로 위치 이동됐는지 꼭!! 확인하고 작업 시작 🚨  
-ex) yongk@PC MINGW64 /d/FinalProject_togetherlion/FinalProject_togetherlion (feature/ad_css)
+`ex) yongk@PC MINGW64 /d/FinalProject_togetherlion/FinalProject_togetherlion (feature/ad_css)`
 
 - 원격저장소(git)의 최신 정보 PULL 해오기    
 `ex) git pull origin main`
