@@ -32,15 +32,14 @@ git switch -c 브랜치명
 `ex) git pull origin main`
 
 ## ③ ⚡⚡⚡ COMMIT>PUSH 전, 확인 사항 ⚡⚡⚡
-- 나의 브랜치에서 변경 사항 ADD 해주기
-ex) 
+- 내 브랜치에서 변경 사항 ADD 해주기   
 ```
 git add .
 git commit -m '커밋메시지'
 git push origin 브랜치명
 ```
-- 나의 브랜치 변경 사항을 main 에 PUSH 하기   
-  **★ 원격에 변경사항 있다면 push 하기 전, pull 을  먼저 진행해야 함!!!!!**
+- 내 브랜치 변경 사항을 main 에 PUSH 하기   
+  **★ 원격에 변경사항 있다면 push 하기 전, pull 을 먼저 진행해야 함!!!!!**
 ```
 git switch main
 (git pull origin main) → 원격에 변경사항 있을 경우에
@@ -55,10 +54,10 @@ git branch -d 브랜치명
 ## ETC ⋯
 - 페이지마다 로그인/비로그인 상태 잘 구분
 - (전에 넘겨받은 게 있다면) 페이지 이동할 때마다 멤버코드 갖고다니게  
-  → push 하고 나면, 팀원들 pull하고 작업 이어서 할 수 있도록
-- view 작업이 아직 안 끝나서⋯ ⋯ , .jsp 파일이 WEB-INF 안에 없습니다.  
-  view 작업 완료 된 페이지 작업 시, webcontent에서 삭제하지 말고,   
-  복붙해서 WEB-INF > view > user 또는 WEB-INF > view > admin 에 넣어서 작업해주세요~  
+- view 작업이 아직 안 끝나서⋯⋯ , .jsp 파일이 WEB-INF 안에 없습니다.  
+  view 작업 완료된 페이지 작업 시, webcontent에서 삭제하지 말고,   
+  복붙해서 WEB-INF > view > user 또는 WEB-INF > view > admin 에 넣어서 작업해주세요~   
+  view 작업 완료 후, 제가 지울 예정입니다.  
   → 🚦 작업 중/완료한 거 상황은 드라이브에 잘 올려주기 (서로 꼬이는 거 방지하기 위해서)  
 
 > ㅎㅅㅎ~~~    
