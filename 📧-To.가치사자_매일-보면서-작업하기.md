@@ -47,6 +47,7 @@ git push origin 브랜치명
 git switch main
 (git pull origin main) → 원격에 변경사항 있을 경우에
 git merge 브랜치명
+git push
 ```
 - 성공적으로 모두 진행되었다면, 해당 브랜치 삭제!
 ```
