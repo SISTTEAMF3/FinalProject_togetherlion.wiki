@@ -9,7 +9,6 @@ git pull origin main
 ```
 git add .
 git commit -m '커밋메시지'
-git push origin 브랜치명
 git switch main
 git pull origin main  (→ 원격에 변경사항 있을 경우)
 git merge 브랜치명
@@ -22,7 +21,8 @@ git branch -d 브랜치명 (→ 성공적으로 push 됐을 때)
 git pull origin main
 git switch main
 git pull
-```
+git switch 본인브랜치
+```  
 #
 #### 🚨 commit>push 하기 전에 꼭 말해주기 (팀원들 pull 하고 작업 이어서 할 수 있도록) 
 #### 🚨 로컬 내역 push 안 된다고, 절대 강제로 push 하지 말기 
@@ -63,7 +63,6 @@ git switch -c 브랜치명
 ```
 git add .
 git commit -m '커밋메시지'
-git push origin 브랜치명
 ```
 - 내 브랜치 변경 사항을 main 에 PUSH 하기   
   **★ 원격에 변경사항 있다면 push 하기 전, pull 을 먼저 진행해야 함!!!!!**
