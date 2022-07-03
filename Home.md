@@ -19,7 +19,7 @@
 | Member | e-mail |
 | ----------- | ----------- |
 | 김정용(팀장) | cin03023@gmail.com |
-| 신시은 | 1031cory@gmail.com |
+| 신시은 | [1031cory@naver.com](mailto:1031cory@naver.com) |
 | 우수정 | wsj00332299@gmail.com |
 | 이시우 | siwooeel@gmail.com |
 | 이아린 | linavely99@gmail.com |
