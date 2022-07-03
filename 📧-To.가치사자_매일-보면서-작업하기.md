@@ -1,7 +1,7 @@
 # 🔥 🔥 🔥 
 #### 🚨 commit>push 하기 전에 꼭 말해주기 (팀원들 pull 하고 작업 이어서 할 수 있도록) 
 #### 🚨 로컬 내역 push 안 된다고, 절대 강제로 push 하지 말기 
-#### 🚨 실수했다고 당황해서 git bash, sourceTree에 아무거나 입력, 아무거나 클릭 XXXXXX 
+#### 🚨 실수했다고 당황해서 git bash, Sourcetree에 아무거나 입력, 아무거나 클릭 XXXXXX 
 #### 🚨 실수했다고 원격에 있는 파일 상의 없이 그냥 삭제 XXX 
 #### 🚨 Git 부분에서 이상있으면 혼자 해결하려고 하지 말고, 바로 얘기해주기⋯ (다 꼬일 수 있음⋯💦) 
 #### 🚨 아래의 _②번, ③번 작업 시작 전/COMMIT>PUSH 전 확인 사항_ 은 꼭!!! 확인하고 진행하기 
@@ -29,7 +29,10 @@ git switch -c 브랜치명
 `ex) yongk@PC MINGW64 /d/FinalProject_togetherlion/FinalProject_togetherlion (feature/ad_css)`
 
 - 원격저장소(git)의 최신 정보 PULL 해오기    
-`ex) git pull origin main`
+`ex) git pull origin main`  
+
+ #### 👉 Sourcetree 로 해도 됩니다~  
+
 
 ## ③ ⚡⚡⚡ COMMIT>PUSH 전, 확인 사항 ⚡⚡⚡
 - 내 브랜치에서 변경 사항 ADD 해주기   
@@ -49,6 +52,8 @@ git merge 브랜치명
 ```
 git branch -d 브랜치명
 ```
+ #### 👉 Sourcetree 로 해도 됩니다~   
+
 
 
 ## ETC ⋯
